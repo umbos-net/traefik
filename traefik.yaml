@@ -2,8 +2,6 @@ api:
   dashboard: true
   insecure: false
 entryPoints:
-  dns:
-    address: ":53/udp"
   http:
     address: ":80"
     http:
