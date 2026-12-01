@@ -43,8 +43,8 @@ http:
     freddie-herpstat:
       loadBalancer:
         servers:
-          - url: "http://192.168.50.3" 
+          - url: "http://${FREDDIE_HERPSTAT_IP}" 
     gateway:
       loadBalancer:
         servers:
-          - url: "http://192.168.50.1"
+          - url: "http://${GATEWAY_IP}"
