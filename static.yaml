@@ -43,8 +43,8 @@ http:
     freddie-herpstat:
       loadBalancer:
         servers:
-          - url: "http://${FREDDIE_HERPSTAT_IP}" 
+          - url: "http://{{ env "FREDDIE_HERPSTAT_IP" }}"
     gateway:
       loadBalancer:
         servers:
-          - url: "http://${GATEWAY_IP}"
+          - url: "http://{{ env "GATEWAY_IP" }}"
