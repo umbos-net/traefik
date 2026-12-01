@@ -15,7 +15,7 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - certificates:/certificates
     environment:
-      CLOUDFLARE_API_KEY: ${CLOUDFLARE_API_KEY}
+      CLOUDFLARE_DNS_API_TOKEN: ${CLOUDFLARE_DNS_API_TOKEN}
       FREDDIE_HERPSTAT_IP: ${FREDDIE_HERPSTAT_IP}
       GATEWAY_IP: ${GATEWAY_IP}
 networks:
