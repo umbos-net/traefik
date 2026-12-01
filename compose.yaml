@@ -15,7 +15,6 @@ services:
       - ./traefik.yaml:/etc/traefik/traefik.yaml:ro
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - certificates:/certificates
-    env_file: ./.env,
     environment:
       FREDDIE_HERPSTAT_IP: ${FREDDIE_HERPSTAT_IP}
       GATEWAY_IP: ${GATEWAY_IP}
